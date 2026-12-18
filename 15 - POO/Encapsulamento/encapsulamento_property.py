@@ -15,3 +15,9 @@ def nota(self, valor):
         self._nota = valor
     else:
         print("A nota deve estar entre 0 e 10.")
+
+
+# o atributo deleter permite que você defina um método para excluir o valor de um atributo. Isso é útil quando você deseja fornecer uma maneira controlada de remover ou limpar o valor de um atributo, em vez de simplesmente permitir que ele seja excluído diretamente.
+@nota.deleter 
+def nota(self):
+    pass 
