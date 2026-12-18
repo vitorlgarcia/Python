@@ -1,6 +1,6 @@
 # No python também existe o conceito de propriedades, que permite criar métodos getter e setter de forma mais elegante usando o decorador @property. Isso permite acessar os atributos como se fossem públicos, mas ainda assim mantendo o controle sobre o acesso e a modificação dos dados.
 
-from encapsulamento_property import Avaliacao
+from encapsulamento2 import Avaliacao
 from rich import print, inspect
 
 def main():
